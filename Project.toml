@@ -1,6 +1,6 @@
 name = "BellPolytopes"
 uuid = "38bdb6f4-c11c-4b2a-9c62-3601ea4ec58a"
-version = "0.2.3"
+version = "0.2.4"
 authors = ["S. Designolle <sebastien.designolle@gmail.com> and contributors"]
 
 [deps]
@@ -18,7 +18,7 @@ Combinatorics = "1"
 FrankWolfe = "0.6"
 Ket = "0.11"
 LinearAlgebra = "1"
-Polyhedra = "0.8"
+Polyhedra = "0.9"
 Printf = "1"
 Random = "1"
 Serialization = "1"
