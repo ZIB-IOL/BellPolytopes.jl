@@ -26,7 +26,7 @@ end
 makedocs(;
     modules = [BellPolytopes],
     authors = "ZIB AISST",
-    repo = "https://github.com/ZIB-IOL/BellPolytopes.jl/blob/{commit}{path}#{line}",
+    repo = Documenter.Remotes.GitHub("ZIB-IOL", "BellPolytopes.jl"),
     sitename = "BellPolytopes.jl",
     format = Documenter.HTML(;
         prettyurls = get(ENV, "CI", "false") == "true",
